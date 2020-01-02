@@ -1,1 +1,1 @@
-### Valyr, a game of war and intrigue
+### Valyr, an open source war game
