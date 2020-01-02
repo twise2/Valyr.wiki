@@ -1,1 +1,0 @@
-# Valyr, an open source war game
